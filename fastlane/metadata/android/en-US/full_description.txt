@@ -1,0 +1,9 @@
+Scientific Calculator is a scientific calculator for Android that works fully offline, with no ads and no data collection.
+
+Features:
+- Scientific operations: powers, roots, logarithms, trigonometry and constants
+- SHIFT function explained on screen
+- Static navy-blue layout designed to fit the screen without scrolling
+- Splash screen on open
+
+Ideal for study and everyday work, with no internet needed.

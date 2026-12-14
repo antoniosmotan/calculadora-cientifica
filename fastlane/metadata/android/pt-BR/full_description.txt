@@ -1,0 +1,9 @@
+Calculadora Científica é uma calculadora científica para Android que funciona totalmente offline, sem anúncios e sem coleta de dados.
+
+Recursos:
+- Operações científicas: potências, raízes, logaritmos, trigonometria e constantes
+- Função SHIFT explicada na própria tela
+- Layout estático em azul-marinho, pensado para caber na tela sem rolagem
+- Tela de apresentação ao abrir
+
+Ideal para estudos e para o trabalho do dia a dia, sem depender de internet.

@@ -1,0 +1,1 @@
+Versão 2.0: layout azul-marinho estático, SHIFT explicado e tela de apresentação.

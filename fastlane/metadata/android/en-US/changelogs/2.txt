@@ -1,0 +1,1 @@
+Version 2.0: static navy-blue layout, explained SHIFT and splash screen.
